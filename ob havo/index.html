@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ob-havo Ilovasi (24 soatlik va Haftalik)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="search">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Shahar nomini kiriting (masalan: Toshkent)"
+          spellcheck="false"
+        />
+        <button id="search-btn">Qidirish</button>
+      </div>
+      <div class="error" id="error-msg">
+        Shahar topilmadi! Qaytadan urinib ko'ring.
+      </div>
+
+      <div class="weather" id="weather-box">
+        <!-- Hozirgi ob-havo -->
+        <div class="current-weather">
+          <div class="weather-icon" id="weather-icon">☀️</div>
+          <h1 class="temp" id="temp">--°C</h1>
+          <h2 class="city" id="city">Shahar</h2>
+          <p class="description" id="description">Ob-havo holati</p>
+          <div class="details">
+            <div class="col">
+              <p class="humidity" id="humidity">--%</p>
+              <p>Namlik</p>
+            </div>
+            <div class="col">
+              <p class="wind" id="wind">-- km/soat</p>
+              <p>Shamol</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 24 soatlik ob-havo -->
+        <div class="forecast-section">
+          <h3>24 soatlik prognoz</h3>
+          <div class="hourly-container" id="hourly-container">
+            <!-- JS orqali to'ldiriladi -->
+          </div>
+        </div>
+
+        <!-- 7 kunlik (Hafta kunlari) ob-havo -->
+        <div class="forecast-section">
+          <h3>Hafta kunlari prognozi</h3>
+          <div class="daily-container" id="daily-container">
+            <!-- JS orqali to'ldiriladi -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

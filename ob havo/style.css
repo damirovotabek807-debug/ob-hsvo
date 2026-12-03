@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  color: #fff;
+  border-radius: 24px;
+  padding: 30px 25px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search input {
+  border: 0;
+  outline: 0;
+  background: #ebfffc;
+  color: #333;
+  padding: 12px 18px;
+  height: 48px;
+  border-radius: 25px;
+  flex: 1;
+  font-size: 15px;
+}
+
+.search button {
+  border: 0;
+  outline: 0;
+  background: #00feba;
+  color: #1e3c72;
+  font-weight: bold;
+  border-radius: 25px;
+  height: 48px;
+  padding: 0 20px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.search button:hover {
+  background: #00d6a0;
+}
+
+.weather {
+  display: none;
+  margin-top: 25px;
+}
+
+.weather-icon {
+  font-size: 64px;
+  margin-bottom: 5px;
+}
+
+.temp {
+  font-size: 56px;
+  font-weight: 600;
+}
+
+.city {
+  font-size: 26px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+.description {
+  font-size: 16px;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  padding: 15px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.humidity,
+.wind {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Prognoz bo'limlari */
+.forecast-section {
+  margin-top: 22px;
+  text-align: left;
+}
+
+.forecast-section h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 24 soatlik gorizontal ro'yxat */
+.hourly-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.hourly-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.hourly-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+}
+
+.hour-item {
+  min-width: 72px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 10px 8px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.hour-time {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.hour-icon {
+  font-size: 24px;
+  margin: 6px 0;
+}
+
+.hour-temp {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Hafta kunlari ro'yxati */
+.daily-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.day-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 10px 16px;
+  border-radius: 14px;
+}
+
+.day-name {
+  width: 115px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.day-icon {
+  font-size: 22px;
+}
+
+.day-temps {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.day-temps span {
+  opacity: 0.7;
+  font-weight: 400;
+  margin-left: 6px;
+}
+
+.error {
+  text-align: left;
+  margin-left: 10px;
+  font-size: 14px;
+  margin-top: 12px;
+  color: #ffcccc;
+  display: none;
+}
